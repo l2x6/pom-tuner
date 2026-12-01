@@ -72,7 +72,7 @@
         <assertj.version>3.27.7</assertj.version>
         <cli-assured.version>0.1.1</cli-assured.version>
         <domtrip.version>1.9.0</domtrip.version>
-        <junit.version>5.14.4</junit.version>
+        <junit.version>5.14.5</junit.version>
         <slf4j.version>2.0.20</slf4j.version>
 
         <!-- Plugins and their dependencies -->
