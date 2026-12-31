@@ -417,6 +417,7 @@ limitations under the License.</inlineHeader>
                                         <exclude>**/create-extension-templates/*</exclude>
                                         <exclude>**/README.*</exclude>
                                         <exclude>**/.gitkeep</exclude>
+                                        <exclude>.directory</exclude>
                                         <exclude>.gitattributes/</exclude>
                                         <exclude>.mvn/wrapper/</exclude>
                                         <exclude>LICENSE</exclude>
